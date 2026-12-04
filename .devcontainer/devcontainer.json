@@ -1,5 +1,5 @@
 {
-  "name": "bun-app",
+  "name": "bun-app-starter",
   "image": "oven/bun:1.4.4-debian",
   "features": {
     "ghcr.io/devcontainers/features/common-utils:2": {},

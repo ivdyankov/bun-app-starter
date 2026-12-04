@@ -1,11 +1,11 @@
-# bun-app
+# bun-app-starter
 
 Template for new Bun apps: oxlint, fallow, Claude Code hooks, a dev container and an example test.
 
 ## Use it
 
 ```bash
-bun create ivdyankov/bun-app my-app
+bun create ivdyankov/bun-app-starter my-app
 ```
 
 Or click **Use this template** on GitHub, then open the new repo in a Codespace.

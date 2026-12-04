@@ -1,5 +1,5 @@
 {
-  "name": "bun-app",
+  "name": "bun-app-starter",
   "private": true,
   "type": "module",
   "module": "index.ts",
