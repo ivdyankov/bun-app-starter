@@ -1,0 +1,23 @@
+{
+  "name": "bun-app",
+  "private": true,
+  "type": "module",
+  "module": "index.ts",
+  "scripts": {
+    "fallow": "fallow",
+    "lint": "oxlint",
+    "typecheck": "bun check",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "fallow": "^3.42.0",
+    "oxlint": "^1.93.0"
+  },
+  "peerDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "bun-create": {
+    "start": "bun run index.ts"
+  }
+}
